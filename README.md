@@ -1,6 +1,6 @@
 # AI Powered Smart Factory Safety and Logistics Monitoring System
 
-Production-ready Flask project foundation for a smart factory safety and logistics monitoring system.
+Production-ready Flask backend foundation for a smart factory safety and logistics monitoring system.
 
 ## Tech Stack
 
@@ -12,6 +12,8 @@ Production-ready Flask project foundation for a smart factory safety and logisti
 - OpenCV
 - YOLOv8
 - Environment variables with `.env`
+- Flask-Login
+- Application logging
 
 ## Project Structure
 

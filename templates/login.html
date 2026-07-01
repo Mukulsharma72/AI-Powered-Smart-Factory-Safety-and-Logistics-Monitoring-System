@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="login-section">
+    <div class="container">
+        <div class="row justify-content-center align-items-center min-vh-75 py-5">
+            <div class="col-md-9 col-lg-5">
+                <div class="login-card">
+                    <div class="text-center mb-4">
+                        <div class="login-icon mx-auto mb-3">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+                        <h1 class="h3 fw-bold mb-2">Secure Operator Login</h1>
+                        <p class="text-secondary mb-0">Access the smart factory monitoring console.</p>
+                    </div>
+
+                    <form method="post" action="{{ url_for('auth.login') }}">
+                        <div class="mb-3">
+                            <label class="form-label" for="email">Email address</label>
+                            <input class="form-control form-control-lg" id="email" name="email" type="email" autocomplete="email" placeholder="operator@example.com" required>
+                        </div>
+                        <div class="mb-4">
+                            <label class="form-label" for="password">Password</label>
+                            <input class="form-control form-control-lg" id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter password" required>
+                        </div>
+                        <button class="btn btn-primary btn-lg w-100" type="submit">
+                            <i class="bi bi-lock-fill"></i>
+                            Sign In
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

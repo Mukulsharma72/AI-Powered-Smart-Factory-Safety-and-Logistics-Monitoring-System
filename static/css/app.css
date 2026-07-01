@@ -1,0 +1,115 @@
+:root {
+    --factory-ink: #18212f;
+    --factory-muted: #667085;
+    --factory-accent: #0f766e;
+    --factory-blue: #1d4ed8;
+    --factory-surface: #ffffff;
+    --factory-bg: #f6f8fb;
+}
+
+body {
+    background: var(--factory-bg);
+    color: var(--factory-ink);
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.app-navbar {
+    background: #111827;
+    box-shadow: 0 10px 30px rgba(17, 24, 39, 0.16);
+}
+
+.min-vh-75 {
+    min-height: 75vh;
+}
+
+.text-accent {
+    color: var(--factory-accent);
+}
+
+.home-hero {
+    background:
+        linear-gradient(135deg, rgba(15, 118, 110, 0.09), rgba(29, 78, 216, 0.06)),
+        var(--factory-bg);
+}
+
+.status-badge {
+    align-items: center;
+    display: inline-flex;
+    gap: 0.5rem;
+    padding: 0.9rem 1rem;
+}
+
+.system-panel,
+.login-card {
+    background: var(--factory-surface);
+    border: 1px solid rgba(24, 33, 47, 0.08);
+    border-radius: 8px;
+    box-shadow: 0 20px 50px rgba(24, 33, 47, 0.1);
+}
+
+.panel-header {
+    align-items: center;
+    border-bottom: 1px solid rgba(24, 33, 47, 0.08);
+    display: flex;
+    gap: 0.5rem;
+    padding: 1rem 1.25rem;
+}
+
+.panel-header span {
+    background: #d0d5dd;
+    border-radius: 999px;
+    display: block;
+    height: 0.7rem;
+    width: 0.7rem;
+}
+
+.panel-body {
+    padding: 1.25rem;
+}
+
+.metric-row {
+    align-items: center;
+    border-bottom: 1px solid rgba(24, 33, 47, 0.08);
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 0;
+}
+
+.metric-row:last-child {
+    border-bottom: 0;
+}
+
+.metric-row span {
+    color: var(--factory-muted);
+}
+
+.metric-row strong {
+    color: var(--factory-accent);
+}
+
+.login-section {
+    background:
+        linear-gradient(135deg, rgba(17, 24, 39, 0.05), rgba(15, 118, 110, 0.08)),
+        var(--factory-bg);
+}
+
+.login-card {
+    padding: 2rem;
+}
+
+.login-icon {
+    align-items: center;
+    background: rgba(15, 118, 110, 0.1);
+    border-radius: 8px;
+    color: var(--factory-accent);
+    display: flex;
+    font-size: 2rem;
+    height: 4rem;
+    justify-content: center;
+    width: 4rem;
+}
+
+.btn-primary {
+    background: var(--factory-blue);
+    border-color: var(--factory-blue);
+}

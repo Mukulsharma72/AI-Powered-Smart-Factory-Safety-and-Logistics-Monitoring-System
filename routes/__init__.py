@@ -1,1 +1,1 @@
-"""Application routes package."""
+"""HTTP route blueprints."""

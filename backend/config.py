@@ -31,3 +31,7 @@ class Config:
     UPLOAD_FOLDER = str(BASE_DIR / "uploads")
     REPORT_FOLDER = str(BASE_DIR / "reports")
     WEIGHTS_FOLDER = str(BASE_DIR / "weights")
+    LOG_FOLDER = str(BASE_DIR / "logs")
+
+    BOOTSTRAP_CDN_URL = "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    BOOTSTRAP_ICONS_CDN_URL = "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
